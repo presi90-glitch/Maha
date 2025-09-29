@@ -4,7 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { newsArticles, citizenServices, departments } from '@/lib/data';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Icon } from '@/lib/icons';
+import { Icon } from '@/lib/icons.tsx';
 
 function Hero() {
   const heroImage = PlaceHolderImages.find((p) => p.id === 'hero');

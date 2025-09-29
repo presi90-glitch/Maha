@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { Card } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { resolutions as allResolutions } from '@/lib/data';
-import { Icon } from '@/lib/icons';
+import { Icon } from '@/lib/icons.tsx';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';

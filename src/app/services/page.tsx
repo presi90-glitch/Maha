@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { Card, CardContent } from '@/components/ui/card';
 import { citizenServices } from '@/lib/data';
-import { Icon } from '@/lib/icons';
+import { Icon } from '@/lib/icons.tsx';
 
 export default function ServicesPage() {
   return (

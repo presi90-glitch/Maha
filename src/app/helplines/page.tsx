@@ -1,6 +1,6 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { helplines } from '@/lib/data';
-import { Icon } from '@/lib/icons';
+import { Icon } from '@/lib/icons.tsx';
 
 export default function HelplinesPage() {
   return (

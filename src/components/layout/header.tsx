@@ -7,7 +7,7 @@ import { navLinks } from '@/lib/data';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Icon } from '@/lib/icons';
+import { Icon } from '@/lib/icons.tsx';
 
 const Logo = () => (
   <svg width="48" height="48" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" className="text-primary">

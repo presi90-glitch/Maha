@@ -5,7 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { departments as allDepartments } from '@/lib/data';
-import { Icon } from '@/lib/icons';
+import { Icon } from '@/lib/icons.tsx';
 import Link from 'next/link';
 
 export default function DepartmentsPage() {
